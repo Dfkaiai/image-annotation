@@ -1,6 +1,6 @@
 # 图片标注助手 · Image Annotation
 
-面向截图说明的可编辑标注器，可独立在浏览器使用，也可构建为飞书云文档小组件。首次公开版本，仓库：[fukaichgong/image-annotation](https://github.com/fukaichgong/image-annotation)。
+面向截图说明的可编辑标注器，可独立在浏览器使用，也可构建为飞书云文档小组件。首个公开版本 v0.1.0，仓库：[fukaichgong/image-annotation](https://github.com/fukaichgong/image-annotation)。
 
 ## 功能
 
@@ -26,7 +26,7 @@
 
 复制 app.json.example 为被 Git 忽略的 app.json，填入你自己创建的 appID 和 blockTypeID，再运行 npm run build:widget。产物在 dist-widget/，其中宿主描述文件按 SDK 的 offlineWeb schema 在本地生成，不读取原作者的登录会话。再通过飞书官方开发工具安装、上传和发布。没有配置时构建明确停止；示例标识不能上线。
 
-源码来自既有组件版本，但本次公开包的宿主构建仍需用你自己的应用配置复验；未重新上传原作者的飞书应用。包内不包含原作者的应用标识、真实文档、截图或缓存。
+独立浏览器编辑器已验证；本次公开包的新飞书适配器仍需用你自己的应用配置部署验收。作者的已发布旧组件已做导入、编号、保存和刷新恢复基线实测，但不能替代新版验收。本次新版上传因 CLI 会话失效未完成。包内不包含原作者的应用标识、真实文档、截图或缓存。
 
 ## 数据与限制
 
@@ -39,8 +39,14 @@
 ## 许可与贡献
 
 原创代码采用 MIT。依赖保留各自许可，见 [第三方说明](THIRD_PARTY_NOTICES.md)。示例 SVG 为原创测试图。
-见 [贡献指南](CONTRIBUTING.md)、[安全说明](SECURITY.md)。未声称已有公共用户或社区维护。
+见 [贡献指南](CONTRIBUTING.md)、[安全说明](SECURITY.md)。作者本人日常使用并确认可用；尚无已核实独立外部采用或社区维护数据。
 
 本次 [验证记录与未覆盖项](docs/VERIFICATION.md) 单独列明，避免把配置存在当作云端 CI 或宿主验收成功。
 
 [CI 检查记录](https://github.com/fukaichgong/image-annotation/actions) · [报告问题](https://github.com/fukaichgong/image-annotation/issues)
+
+## 演示与使用证据
+
+[五步图解演示](docs/DEMO.html) · [原始示例图](examples/sample.svg) · [真实导出结果](examples/annotation-export.png) · [本人使用反馈](docs/USAGE_EVIDENCE.md)
+
+[Release](https://github.com/fukaichgong/image-annotation/releases) 提供浏览器即用 ZIP；解压后打开 index.html，也可用本地静态服务器预览。包内保留许可文件及图解演示。源码开发仍按上面的 npm 命令运行。首次公开版本不等同于已被广泛采用。
