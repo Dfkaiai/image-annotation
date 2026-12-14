@@ -1,0 +1,14 @@
+{
+  "manifestVersion": 1,
+  "appID": "YOUR_FEISHU_APP_ID",
+  "appType": "docs-addon",
+  "blockTypeID": "YOUR_FEISHU_BLOCK_TYPE_ID",
+  "projectName": "图片标注助手",
+  "contributes": {
+    "addPanel": {
+      "initialHeight": 720,
+      "view": "index.html"
+    }
+  },
+  "url": "http://localhost:5173/"
+}
