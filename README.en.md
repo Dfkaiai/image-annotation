@@ -2,7 +2,7 @@
 
 [中文](README.md) | **English**
 
-An editable annotator for explaining screenshots. Use it on its own in the browser, or build it as a Feishu Docs widget. First public release: v0.1.0. Repository: [fukaichgong/image-annotation](https://github.com/fukaichgong/image-annotation).
+An editable annotator for explaining screenshots. Use it on its own in the browser, or build it as a Feishu Docs widget. First public release: v0.1.0. Repository: [Dfkaiai/image-annotation](https://github.com/Dfkaiai/image-annotation).
 
 ## Features
 
@@ -45,10 +45,10 @@ See the [contributing guide](CONTRIBUTING.md) (Chinese) and [security notes](SEC
 
 The [verification record and items not covered](docs/VERIFICATION.md) (Chinese) are listed separately, so that having a configuration in place is not mistaken for passing cloud CI or host acceptance.
 
-[CI runs](https://github.com/fukaichgong/image-annotation/actions) · [Report an issue](https://github.com/fukaichgong/image-annotation/issues)
+[CI runs](https://github.com/Dfkaiai/image-annotation/actions) · [Report an issue](https://github.com/Dfkaiai/image-annotation/issues)
 
 ## Demo and usage evidence
 
 [Five-step illustrated demo](docs/DEMO.html) (Chinese) · [Original sample image](examples/sample.svg) · [Actual export result](examples/annotation-export.png) · [Author's own usage feedback](docs/USAGE_EVIDENCE.md)
 
-[Releases](https://github.com/fukaichgong/image-annotation/releases) provide a ready-to-use browser ZIP; unzip it and open index.html, or preview it with a local static server. The package keeps the license files and the illustrated demo. For source development, use the npm commands above. A first public release does not mean the tool is already widely adopted.
+[Releases](https://github.com/Dfkaiai/image-annotation/releases) provide a ready-to-use browser ZIP; unzip it and open index.html, or preview it with a local static server. The package keeps the license files and the illustrated demo. For source development, use the npm commands above. A first public release does not mean the tool is already widely adopted.
