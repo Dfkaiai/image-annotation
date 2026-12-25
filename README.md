@@ -1,5 +1,7 @@
 # 图片标注助手 · Image Annotation
 
+**中文** | [English](README.en.md)
+
 面向截图说明的可编辑标注器，可独立在浏览器使用，也可构建为飞书云文档小组件。首个公开版本 v0.1.0，仓库：[fukaichgong/image-annotation](https://github.com/fukaichgong/image-annotation)。
 
 ## 功能
