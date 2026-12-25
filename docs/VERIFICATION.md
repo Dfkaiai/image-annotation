@@ -4,7 +4,7 @@
 
 ## 公开源码：已通过
 
-- 首次公开提交 43575b0 的 [云端 CI](https://github.com/fukaichgong/image-annotation/actions/runs/49284356006) 成功：npm ci、边界检查、TypeScript、8 项保存回归测试、网页正式构建。常规工作流仅有 contents:read 权限。
+- 首次公开提交 43575b0 的 [云端 CI](https://github.com/Dfkaiai/image-annotation/actions/runs/49284356006) 成功：npm ci、边界检查、TypeScript、8 项保存回归测试、网页正式构建。常规工作流仅有 contents:read 权限。
 - 本次发布准备再次通过 TypeScript、8 项保存回归测试、独立网页及飞书目标本地构建。版本号和说明材料整理未改变应用实现。
 - Chrome 实测导入原创 sample.svg、绘制箭头、撤销/重做、保存与刷新恢复。
 - PNG 导出实际文件为 960×600、29,040 字节，查看确认原图和完整箭头。样例见 [annotation-export.png](../examples/annotation-export.png)，SHA256 f529613d35f387e2473bf8fe0c79773cfe6362bfb5ea78131fa37a1a1e32a062。

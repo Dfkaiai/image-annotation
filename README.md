@@ -2,7 +2,7 @@
 
 **中文** | [English](README.en.md)
 
-面向截图说明的可编辑标注器，可独立在浏览器使用，也可构建为飞书云文档小组件。首个公开版本 v0.1.0，仓库：[fukaichgong/image-annotation](https://github.com/fukaichgong/image-annotation)。
+面向截图说明的可编辑标注器，可独立在浏览器使用，也可构建为飞书云文档小组件。首个公开版本 v0.1.0，仓库：[Dfkaiai/image-annotation](https://github.com/Dfkaiai/image-annotation)。
 
 ## 功能
 
@@ -45,10 +45,10 @@
 
 本次 [验证记录与未覆盖项](docs/VERIFICATION.md) 单独列明，避免把配置存在当作云端 CI 或宿主验收成功。
 
-[CI 检查记录](https://github.com/fukaichgong/image-annotation/actions) · [报告问题](https://github.com/fukaichgong/image-annotation/issues)
+[CI 检查记录](https://github.com/Dfkaiai/image-annotation/actions) · [报告问题](https://github.com/Dfkaiai/image-annotation/issues)
 
 ## 演示与使用证据
 
 [五步图解演示](docs/DEMO.html) · [原始示例图](examples/sample.svg) · [真实导出结果](examples/annotation-export.png) · [本人使用反馈](docs/USAGE_EVIDENCE.md)
 
-[Release](https://github.com/fukaichgong/image-annotation/releases) 提供浏览器即用 ZIP；解压后打开 index.html，也可用本地静态服务器预览。包内保留许可文件及图解演示。源码开发仍按上面的 npm 命令运行。首次公开版本不等同于已被广泛采用。
+[Release](https://github.com/Dfkaiai/image-annotation/releases) 提供浏览器即用 ZIP；解压后打开 index.html，也可用本地静态服务器预览。包内保留许可文件及图解演示。源码开发仍按上面的 npm 命令运行。首次公开版本不等同于已被广泛采用。
